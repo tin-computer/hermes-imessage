@@ -11,7 +11,16 @@ Your Hermes agent can:
 - Receive image, video, audio and document attachments as local files the agent's vision tools can read.
 - Send images, audio, video and documents that are hosted at an `http(s)` URL. Claw Messenger doesn't take file uploads, so for a local file Hermes tells the user it couldn't be attached.
 
-You need a Claw Messenger account and API key. Plans and limits are on the [pricing page](https://www.clawmessenger.com/pricing); first-time customers get a 7-day trial (card required).
+You need a Claw Messenger account and API key. First-time customers get a 7-day trial (card required).
+
+| Plan | Price a month | Messages a month, sent and received | Registered numbers |
+|---|---|---|---|
+| Base | $5 | 250 | 1 |
+| Growth | $15 | 2,000 | 5 |
+| Plus | $25 | 6,000 | 20 |
+| Pro | $50 | 15,000 | 50 |
+
+Current terms are on the [plans and limits page](https://www.clawmessenger.com/plans-and-limits).
 
 ## Install from the Hermes plugin catalog
 
